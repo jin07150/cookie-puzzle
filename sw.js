@@ -2,11 +2,11 @@
 // A new version installs in the background and WAITS until the player agrees to update
 // (the page sends SKIP_WAITING). Progress lives in localStorage and is never touched.
 const PREFIX = 'cookie-puzzle-'; // 'cookie-puzzle-' (real game) or 'cookie-puzzle-staging-' (test version)
-const CACHE = PREFIX + '47808c8dd4';
-const APP_VERSION = '1.5.1';
-const BUILD_ID = '129f688';
-const NOTES = ["게임 중 배경음악 3곡과 부드러운 클리어 소리를 들을 수 있어요","명예의 전당에서 닉네임을 바꿔도 진행 기록은 그대로 이어져요","예전 닉네임으로 연결하면 최근 이름을 안내하고, 스테이지 로딩도 더 안정적이에요"]; // "what's better" lines for this version, shown before updating
-const FILES = ["./","./assets/index-DjYr6DMF.js","./assets/index-Bdxp4Ro1.css","./assets/jua-BPGZmr7m.woff2","./assets/worker-CmQb3bSl.js","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./icons/icon-180.png","./audio/credits.json","./audio/kalimba.ogg","./audio/happy-lullaby.mp3","./audio/gentle-lullaby.ogg"];
+const CACHE = PREFIX + 'ff5930ee27';
+const APP_VERSION = '1.5.2';
+const BUILD_ID = 'c2049b7';
+const NOTES = ["명예의 전당에서 닉네임 변경과 기기 연결 관리를 한곳에 모았어요","순위가 길어져도 모드 버튼과 계정 관리가 계속 보여요"]; // "what's better" lines for this version, shown before updating
+const FILES = ["./","./assets/index-xUu_CtAE.js","./assets/index-Byhw-7hw.css","./assets/jua-BPGZmr7m.woff2","./assets/worker-CmQb3bSl.js","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./icons/icon-180.png","./audio/credits.json","./audio/kalimba.ogg","./audio/happy-lullaby.mp3","./audio/gentle-lullaby.ogg"];
 const SCOPE = self.registration.scope; // e.g. https://jin07150.github.io/cookie-puzzle-staging/
 
 self.addEventListener('install', (e) => {
